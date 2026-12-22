@@ -18,15 +18,6 @@
 </div>
 
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,50:0EA5E9,100:6366F1&height=180&section=header&text=Predictive%20Asset%20Maintenance&fontSize=32&fontColor=ffffff&animation=fadeIn&desc=AI%20%7C%20Human%20Governance%20%7C%20Clean%20Energy&descSize=16&descAlignY=75" width="100%" />
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=AI-Powered+Predictive+Maintenance;Human-in-the-Loop+AI+Governance;Machine+Learning+for+Clean+Energy;Smarter+Decisions.+Reliable+Infrastructure." alt="Typing SVG" />
-</a>
-
-<br/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
