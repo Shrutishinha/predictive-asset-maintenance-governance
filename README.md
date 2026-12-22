@@ -3,6 +3,23 @@
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:2563EB,100:7C3AED&height=230&section=header&text=Predictive%20Asset%20Maintenance&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=Governance-Aware%20Artificial%20Intelligence&descAlignY=60&descSize=16&animation=fadeIn" width="100%"/>
+
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Predicting+Asset+Failures;Human-in-the-Loop+AI+Governance;Machine+Learning+for+Clean+Energy;Smarter+AI.+Better+Decisions." />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AI-Governance-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine-Learning-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Research-ICIDS%202026-059669?style=for-the-badge"/>
+
+</div>
+
+
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:059669,50:0EA5E9,100:6366F1&height=180&section=header&text=Predictive%20Asset%20Maintenance&fontSize=32&fontColor=ffffff&animation=fadeIn&desc=AI%20%7C%20Human%20Governance%20%7C%20Clean%20Energy&descSize=16&descAlignY=75" width="100%" />
 
 <a href="https://git.io/typing-svg">
