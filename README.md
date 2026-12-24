@@ -24,6 +24,8 @@
 ![Research](https://img.shields.io/badge/Research-ICIDS_2026-blue?style=for-the-badge)
 
 **Predicting Failures | Governing AI | Improving Maintenance Decisions**
+# 🌱 Predictive Asset Maintenance
+### A Governance-Aware AI Simulation for Clean-Energy Infrastructure
 
 </div>
 
