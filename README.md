@@ -235,7 +235,7 @@ Human-in-the-Loop       91%  █████████████████
 Autonomous Maintenance  77%  ███████████████
 ```
 
-### 💰 Maintenance Cost Reduction
+###  Maintenance Cost Reduction
 
 **Predictive Maintenance vs. Time-Based Maintenance**
 
