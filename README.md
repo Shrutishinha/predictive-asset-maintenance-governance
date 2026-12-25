@@ -64,7 +64,7 @@ The primary objective is to understand whether introducing human oversight into 
 
 ---
 
-## 🎯 Research Objectives
+##  Research Objectives
 
 - Develop a machine learning-based predictive maintenance framework.
 - Estimate the probability of asset failure within the next 30 days.
