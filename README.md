@@ -48,7 +48,7 @@
 
 ---
 
-## 📌 Research Overview
+## Research Overview
 
 Can human expertise make AI-driven predictive maintenance more reliable?
 
